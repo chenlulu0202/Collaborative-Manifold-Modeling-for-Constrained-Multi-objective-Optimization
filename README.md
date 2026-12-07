@@ -1,4 +1,4 @@
-# Collaborative-Manifold-Modeling-for-Constrained-Multi-objective-Optimization
+# Collaborative Dual-Time-Scale Manifold Modeling for Constrained Multi-Objective Optimization
 
 This is the official code repository of CMMEA. 
 
