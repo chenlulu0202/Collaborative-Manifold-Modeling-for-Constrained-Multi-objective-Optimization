@@ -1,5 +1,3 @@
-# CMMEA: Review-stage methodological documentation
-
 **Paper:** Collaborative Dual-Time-Scale Manifold Modeling for Constrained Multi-Objective Optimization
 
 **Scope and provenance.** These files consolidate the algorithmic descriptions, experimental settings and aggregate results reported in the revised manuscript, supplementary material and second-round revision summary. They are intended to facilitate inspection of the method and independent reimplementation during peer review. They are descriptive documentation, not the original executable implementation, original configuration files or raw experimental records. No experiments were independently reproduced in preparing this documentation.
